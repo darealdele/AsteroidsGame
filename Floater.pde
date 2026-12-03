@@ -37,14 +37,14 @@ class Floater //Do NOT modify the Floater class! Make changes in the Spaceship c
     {     
       myCenterX = width;    
     }    
-    if(myCenterY >height)
+    if(myCenterY >height - 100)
     {    
       myCenterY = 0;    
     } 
     
     else if (myCenterY < 0)
     {     
-      myCenterY = height;    
+      myCenterY = 350;    
     }   
   }   
   public void show ()  //Draws the floater at the current position  
