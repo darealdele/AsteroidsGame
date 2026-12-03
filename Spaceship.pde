@@ -51,10 +51,10 @@ class Spaceship extends Floater
     myPointDirection = 0;
   }
   public float getCenterX(){
-    return myCenterX;  
+    return (float)(myCenterX);  
   }
   public float getCenterY(){
-    return myCenterY;  
+    return (float)(myCenterY);  
   }
   public void setCord(int x, int y){
     myCenterX = x;
@@ -63,5 +63,14 @@ class Spaceship extends Floater
   public void setSpeed(int x, int y){
     myXspeed = x;
     myYspeed = y;
+  }
+  public float getXSpeed(){
+    return (float)(myXspeed);  
+  }
+  public float getYSpeed(){
+    return (float)(myYspeed);  
+  }
+  public float getPointDirection(){
+    return (float)(myPointDirection);  
   }
 }
