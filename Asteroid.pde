@@ -47,7 +47,7 @@ class Asteroid extends Floater{
     {     
       myCenterX = width;    
     }    
-    if(myCenterY >height)
+    if(myCenterY >height - 120)
     {    
       myCenterY = 0;    
     } 
@@ -85,9 +85,9 @@ class Asteroid extends Floater{
     translate(-1*(float)myCenterX, -1*(float)myCenterY);
   }   
   public float getCenterX(){
-    return myCenterX;  
+    return (float)(myCenterX);  
   }
   public float getCenterY(){
-    return myCenterY;  
+    return (float)(myCenterY);  
   }
 } 
