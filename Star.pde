@@ -4,7 +4,7 @@ class Star{
   private int size;
   public Star(){
     myX = (int)(Math.random()*500);
-    myY = (int)(Math.random()*500);
+    myY = (int)(Math.random()*400);
     size = (int)(Math.random()*5);
   }
   public void drawStar(){
