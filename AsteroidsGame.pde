@@ -18,8 +18,8 @@ public void setup()
 {
   score = 0;
   timer = 0;
-  bullets = new ArrayList<Bullet>();
-  list = new ArrayList<Asteroid>();
+  bullets = new ArrayList();
+  list = new ArrayList();
   for(int i = 0; i < 50; i++){
     list.add(new Asteroid());  
   }
