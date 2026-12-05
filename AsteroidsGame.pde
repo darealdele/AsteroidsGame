@@ -20,7 +20,7 @@ public void setup()
   timer = 0;
   bullets = new ArrayList();
   list = new ArrayList();
-  for(int i = 0; i < 50; i++){
+  for(int i = 0; i < 40; i++){
     list.add(new Asteroid());  
   }
   ship = new Spaceship();
