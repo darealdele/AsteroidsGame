@@ -41,6 +41,9 @@ public void draw()
     text("You Died",250,250);
     text("Press X to Restart",250,300);
     ship.setSpeed(0,0);
+    for(int i = list.size(); i < 40; i++){
+      list.add(new Asteroid());
+    }
   }
   else{
   background(0);
