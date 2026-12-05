@@ -40,6 +40,7 @@ public void draw()
     textAlign(CENTER);
     text("You Died",250,250);
     text("Press X to Restart",250,300);
+    ship.setSpeed(0,0);
   }
   else{
   background(0);
